@@ -1,1 +1,1 @@
-"""GreenAgroNet research reference implementation."""
+"""GreenAgroNet reference implementation; no experimental results are bundled."""
