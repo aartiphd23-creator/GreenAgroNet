@@ -1,0 +1,2 @@
+path,label,class_name,group_id,split,mask
+Apple___Apple_scab/example.jpg,0,Apple___Apple_scab,leaf_001,train,Apple___Apple_scab/example.png
