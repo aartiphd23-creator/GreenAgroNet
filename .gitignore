@@ -1,0 +1,9 @@
+data/
+runs/
+*.pt
+*.pth
+*.onnx
+*.pyc
+__pycache__/
+.pytest_cache/
+.venv/
